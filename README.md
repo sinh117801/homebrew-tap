@@ -1,6 +1,6 @@
 # sinh117801/tap
 
-Homebrew tap for the Khmer Unicode keyboard layout.
+Homebrew tap for the [Khmer Unicode keyboard layout for macOS](https://github.com/sinh117801/khmer-unicode-keyboard-for-macos).
 
 ## Install
 
@@ -8,7 +8,24 @@ Homebrew tap for the Khmer Unicode keyboard layout.
 brew install --cask sinh117801/tap/khmer-unicode-layout
 ```
 
-Then add **Khmer Unicode** in System Settings → Keyboard → Text Input → Edit → `+`.
+> [!IMPORTANT]
+> If you installed the layout from the `openkhmerfonts/tap` (or the older `pp-spaces/khmer-unicode`) tap, uninstall it first:
+> ```bash
+> brew uninstall --cask khmer-unicode-layout
+> ```
+
+## Adding the keyboard layout
+
+1. Open System Settings → Keyboard → Text Input → Edit, and click the `+` button.
+2. Pick **Khmer** from the list, then pick **Khmer Unicode** and click **Add**.
+
+If **Khmer Unicode** isn't listed, log out and back in.
+
+## Uninstall
+
+```bash
+brew uninstall --cask khmer-unicode-layout
+```
 
 ## Releasing a new version
 
